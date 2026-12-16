@@ -23,7 +23,10 @@ python3 -m http.server 8000
 # then open http://localhost:8000
 ```
 
-(Use the server if you want `404.html` and absolute paths to behave like on GitHub Pages.)
+Use the local server to check absolute paths. To preview the custom error page,
+open [404.html](http://localhost:8000/404.html) directly. Python's server returns
+its own error page for missing URLs. To test the automatic fallback, visit a
+missing URL on the deployed GitHub Pages site.
 
 ## Edit
 
